@@ -41,7 +41,7 @@ Somas à mêo: direto 2+2+2+2 = 8; pelo desvio 1+1+2+2+2 = 8 (empata, nêo passa
 - Preços (Firecrawl, Apify, Semrush) só com data e "confira no site"; nenhum serviço pago chamado.
 
 ## Resultado (19/10/2026)
-- Publicado: https://linnoff88-dev.github.io/ (+ `en/`, `es/`).
+- Publicado: https://linnoff88-dev.github.io/arckhe-formacao-arckheseo-sistemas-v72/ (+ `en/`, `es/`).
 - Portêo: `validar.py` OK em PT/EN/ES; `--links` só falha no curso 5 (`formacao-ARCKHÉseo-agentes-v72`, ainda nêo publicado). `conferir-tela.cjs` 27 páginas × 2 larguras OK; simconversa percorrida (máx. 8).
 - Saídas reais rodadas em 19/10/2026: testes (5×OK), auditor (ARCKHÉ AI 50 págs, eventos 30), agente-ready (93 e 69; 73 com `webmcp_api` = 0), gsc-historico e bing-ia (exemplos do repo; bing FICTÍCIO), botlog (montado + real filtrado), `rotina.sh semana|mes`, leitura do agente por `claude -p --tools ""` (assinatura).
 - Imagens: 10 pelo Codex; capa EN/ES editadas pelo Codex, com a linha pequena (kicker) redesenhada em Pillow (Codex errou "ARCKHÉŞEO"/"FORMACÍON" duas vezes). Sem flux.
