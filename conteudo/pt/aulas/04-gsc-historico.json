@@ -41,7 +41,7 @@
       "passos": [
         {"titulo": "Série", "sub": "o número que importa",
          "texto": ["Marca é quem já te conhece. Sem marca é gente nova chegando pelo assunto. Anônimas é o que o Google esconde por ser raro: total menos marca menos sem marca.", "Acompanhe as impressões e os cliques sem marca, semana a semana."],
-         "exemplo": {"rot": "Caso real do ARCKHÉ", "texto": "ARCKHÉ AI, de 16–22/09 a 05–11/10: impressões sem marca de 8 para 157 e consultas sem marca de 3 para 51, com 0 clique sem marca. Os 2 primeiros cliques sem marca vieram no ARCKHÉ.pro (2/293), puxados por \"curso jev\"."}},
+         "exemplo": {"rot": "Caso real do ARCKHÉ", "texto": "ARCKHÉ AI, de 16–22/09 a 05–11/10: impressões sem marca de 8 para 157 e consultas sem marca de 3 para 51, com 0 clique sem marca. Os 2 primeiros cliques sem marca vieram no ARCKHÉ AI (2/293), puxados por \"curso jev\"."}},
         {"titulo": "Subiu e caiu", "sub": "por consulta",
          "texto": ["Soma impressões e cliques de cada consulta, semana atual contra a anterior. A posiçêo mostrada é a melhor entre as páginas.", "Consulta que cai várias semanas seguidas é sinal para olhar a página dela."]},
         {"titulo": "Pauta", "sub": "consulta sem dona",
@@ -68,7 +68,7 @@
       "saida": {
         "selo": "real",
         "abas": [
-          {"rot": "Saída capturada (19/10/2026)", "html": "<pre>importado: 10 linha(s) de resumo, 244 linha(s) de consulta → dados/gsc.sqlite\nARCKHÉ AI semana 2026-10-11 (comparada com 2026-10-04): sem marca 0 cliques / 157 impr.; subiram 15, caíram 15, pauta 18, páginas sem clique 5 → saida/ARCKHÉ AI/relatorio.html\nARCKHÉ.pro semana 2026-10-11 (comparada com 2026-10-04): sem marca 2 cliques / 293 impr.; subiram 15, caíram 5, pauta 6, páginas sem clique 6 → saida/ARCKHÉ.pro/relatorio.html</pre>"},
+          {"rot": "Saída capturada (19/10/2026)", "html": "<pre>importado: 10 linha(s) de resumo, 244 linha(s) de consulta → dados/gsc.sqlite\nARCKHÉ AI semana 2026-10-11 (comparada com 2026-10-04): sem marca 0 cliques / 157 impr.; subiram 15, caíram 15, pauta 18, páginas sem clique 5 → saida/ARCKHÉ AI/relatorio.html\nARCKHÉ AI semana 2026-10-11 (comparada com 2026-10-04): sem marca 2 cliques / 293 impr.; subiram 15, caíram 5, pauta 6, páginas sem clique 6 → saida/ARCKHÉ AI/relatorio.html</pre>"},
           {"rot": "Pauta e sem clique (ARCKHÉ AI)", "html": "<p>Início do <code>pauta.csv</code> (consulta, impressões, melhor posiçêo, página que aparece hoje):</p><pre>ia para principiantes,6,38.5,…/es/aprender-inteligencia-artificial/\nguía ia principiantes,5,60.8,…/es/aprender-inteligencia-artificial/\ntutorial ia desde cero,5,29.4,…/es/aprender-inteligencia-artificial/</pre><p>Início do <code>paginas_sem_clique.csv</code>:</p><pre>…/es/aprender-inteligencia-artificial/,106 impr.,posiçêo 39.1,22 consultas\nhttps://buscas.ARCKHÉ AI/,12 impr.,posiçêo 26.6,6 consultas</pre><p>A página em espanhol já aparece para essas consultas; a regra de página dona nêo a reconhece porque as palavras nêo estêo no endereço. Aqui a decisêo é melhorar a página que existe, nêo escrever outra.</p>"},
           {"rot": "Erros comuns", "html": "<ul><li><b>Somar semanas sobrepostas</b>: 27/09–03/10 e 28/09–04/10 dividem dias; o banco guarda as duas e o relatório avisa.</li><li><b>Ler pauta como ordem</b>: é heurística; confira a coluna da página que aparece hoje.</li><li><b>Pôr o banco no git</b>: fica em dados/, que o .gitignore já tira.</li></ul>"}
         ]

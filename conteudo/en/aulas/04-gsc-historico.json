@@ -94,7 +94,7 @@
           ],
           "exemplo": {
             "rot": "Real ARCKHÉ case",
-            "texto": "ARCKHÉ AI, from 09/16–22 to 10/05–11: non-branded impressions went from 8 to 157 and non-branded queries from 3 to 51, with 0 non-branded clicks. The first 2 non-branded clicks came on ARCKHÉ.pro (2/293), driven by \"curso jev\"."
+            "texto": "ARCKHÉ AI, from 09/16–22 to 10/05–11: non-branded impressions went from 8 to 157 and non-branded queries from 3 to 51, with 0 non-branded clicks. The first 2 non-branded clicks came on ARCKHÉ AI (2/293), driven by \"curso jev\"."
           }
         },
         {
@@ -158,7 +158,7 @@
         "abas": [
           {
             "rot": "Captured output (10/19/2026)",
-            "html": "<pre>importado: 10 linha(s) de resumo, 244 linha(s) de consulta → dados/gsc.sqlite\nARCKHÉ AI semana 2026-10-11 (comparada com 2026-10-04): sem marca 0 cliques / 157 impr.; subiram 15, caíram 15, pauta 18, páginas sem clique 5 → saida/ARCKHÉ AI/relatorio.html\nARCKHÉ.pro semana 2026-10-11 (comparada com 2026-10-04): sem marca 2 cliques / 293 impr.; subiram 15, caíram 5, pauta 6, páginas sem clique 6 → saida/ARCKHÉ.pro/relatorio.html</pre>"
+            "html": "<pre>importado: 10 linha(s) de resumo, 244 linha(s) de consulta → dados/gsc.sqlite\nARCKHÉ AI semana 2026-10-11 (comparada com 2026-10-04): sem marca 0 cliques / 157 impr.; subiram 15, caíram 15, pauta 18, páginas sem clique 5 → saida/ARCKHÉ AI/relatorio.html\nARCKHÉ AI semana 2026-10-11 (comparada com 2026-10-04): sem marca 2 cliques / 293 impr.; subiram 15, caíram 5, pauta 6, páginas sem clique 6 → saida/ARCKHÉ AI/relatorio.html</pre>"
           },
           {
             "rot": "Content backlog and no clicks (ARCKHÉ AI)",
