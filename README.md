@@ -1,10 +1,10 @@
-[![arckhe-formacao-inemaseo-sistemas-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formacao-inemaseo-sistemas-v72/)
+[![arckhe-formacao-seo-sistemas-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formacao-seo-sistemas-v72/)
 
-# arckhe-formacao-inemaseo-sistemas-v72 — ARCKHÉ AI
+# arckhe-formacao-seo-sistemas-v72 — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-formacao-inemaseo-sistemas-v72/
+**URL:** https://linnoff88-dev.github.io/arckhe-formacao-seo-sistemas-v72/
 
 ## Estrutura
 
@@ -19,9 +19,9 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-formacao-inemaseo-sistemas-v72/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-formacao-inemaseo-sistemas-v72)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-formacao-seo-sistemas-v72/)
+- [Repositório](https://github.com/linnoff88-dev/arckhe-formacao-seo-sistemas-v72)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-formacao-inemaseo-sistemas-v72](https://github.com/linnoff88-dev/arckhe-formacao-inemaseo-sistemas-v72)
+ARCKHÉ AI · [linnoff88-dev/arckhe-formacao-seo-sistemas-v72](https://github.com/linnoff88-dev/arckhe-formacao-seo-sistemas-v72)

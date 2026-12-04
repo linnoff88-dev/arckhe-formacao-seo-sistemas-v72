@@ -162,7 +162,7 @@
           },
           {
             "rot": "Pauta de contenidos y sin clic (ARCKHÉ AI)",
-            "html": "<p>Inicio del <code>pauta.csv</code> (consulta, impresiones, mejor posición, página que aparece hoy):</p><pre>ia para principiantes,6,38.5,…/es/aprender-inteligencia-artificial/\nguía ia principiantes,5,60.8,…/es/aprender-inteligencia-artificial/\ntutorial ia desde cero,5,29.4,…/es/aprender-inteligencia-artificial/</pre><p>Inicio del <code>paginas_sem_clique.csv</code>:</p><pre>…/es/aprender-inteligencia-artificial/,106 impr.,posiçêo 39.1,22 consultas\nhttps://buscas.ARCKHÉ AI/,12 impr.,posiçêo 26.6,6 consultas</pre><p>La página en español ya aparece para estas consultas; la regla de página dueña no la reconoce porque las palabras no están en la dirección. Aquí la decisión es mejorar la página que existe, no escribir otra.</p>"
+            "html": "<p>Inicio del <code>pauta.csv</code> (consulta, impresiones, mejor posición, página que aparece hoy):</p><pre>ia para principiantes,6,38.5,…/es/aprender-inteligencia-artificial/\nguía ia principiantes,5,60.8,…/es/aprender-inteligencia-artificial/\ntutorial ia desde cero,5,29.4,…/es/aprender-inteligencia-artificial/</pre><p>Inicio del <code>paginas_sem_clique.csv</code>:</p><pre>…/es/aprender-inteligencia-artificial/,106 impr.,posição 39.1,22 consultas\nhttps://buscas.ARCKHÉ AI/,12 impr.,posição 26.6,6 consultas</pre><p>La página en español ya aparece para estas consultas; la regla de página dueña no la reconoce porque las palabras no están en la dirección. Aquí la decisión es mejorar la página que existe, no escribir otra.</p>"
           },
           {
             "rot": "Errores comunes",
