@@ -1,21 +1,21 @@
 {
   "id": "formacao-inemaseo-sistemas-v72",
   "lang": "pt-BR",
-  "url": "https://inematds.github.io/formacao-inemaseo-sistemas-v72/",
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-seo-sistemas-v72/",
   "nome": "inemaSEO 7 — Sistemas: monte o seu Semrush aberto",
   "sub": "Formação inemaSEO · curso 7 de 7",
   "volta": {
     "t": "Área inemaSEO",
-    "href": "https://eventos.inema.pro/inemaseo/"
+    "href": "https://eventos.arckhe.pro/inemaseo/"
   },
   "lado_card": {
     "rot": "Formação inemaSEO",
     "t": "Curso 7 de 7",
     "texto": "As ferramentas medem; o alicerce e o conteúdo é que mudam o número. Se ainda não fez, comece pelo curso 1.",
     "link": "Ir para o curso 1",
-    "href": "https://inematds.github.io/formacao-inemaseo-fundacao-v72/"
+    "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-sistemas-v72/formacao-inemaseo-fundacao-v72/"
   },
-  "rodape": "INEMA.CLUB · conteúdo aberto e gratuito · formato INEMA Learning v7.2 · <a href=\"https://eventos.inema.pro/inemaseo/\">eventos.inema.pro/inemaseo</a> · <a href=\"https://github.com/inematds/inemaseo-sistemas\">inemaseo-sistemas (MIT)</a> · <a href=\"https://inema.club/\">inema.club</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ AI Learning v7.2 · <a href=\"https://eventos.arckhe.pro/inemaseo/\">eventos.arckhe.pro/inemaseo</a> · <a href=\"https://github.com/linnoff88-dev/inemaseo-sistemas\">inemaseo-sistemas (MIT)</a> · <a href=\"https://arckhe/\">arckhe</a>",
   "videos": {},
   "inicio": {
     "kicker": "Formação inemaSEO · curso 7 de 7 · 8 aulas",
@@ -24,7 +24,7 @@
     "cta": "Começar pela aula 1",
     "cta2": {
       "t": "Ver o repositório inemaseo-sistemas",
-      "href": "https://github.com/inematds/inemaseo-sistemas"
+      "href": "https://github.com/linnoff88-dev/inemaseo-sistemas"
     },
     "capa_alt": "Notebook com terminal aberto sobre uma mesa escura, com o título do curso: monte o seu Semrush aberto.",
     "numeros": [
@@ -58,7 +58,7 @@
         "itens": [
           "<b>1 Fundação</b>, <b>2 Conteúdo</b> e <b>3 Medição</b>: o alicerce técnico, as páginas que só você pode escrever e o número das buscas sem a sua marca.",
           "<b>4 Nas IAs</b>, <b>5 Com Agentes</b> e <b>6 Profissional</b>: painéis oficiais de IA, agentes no repetitivo e SEO como serviço.",
-          "<b>7 Sistemas</b> (este curso): as ferramentas que medem tudo isso, abertas no <a href=\"https://github.com/inematds/inemaseo-sistemas\">inemaseo-sistemas</a>. Pode ser feito depois do curso 1."
+          "<b>7 Sistemas</b> (este curso): as ferramentas que medem tudo isso, abertas no <a href=\"https://github.com/linnoff88-dev/inemaseo-sistemas\">inemaseo-sistemas</a>. Pode ser feito depois do curso 1."
         ]
       }
     ]

@@ -60,7 +60,7 @@
       "sub": "Só Python 3.10+ com a biblioteca padrão. Nada para instalar além do git.",
       "blocos": [
         {"rot": "Terminal · baixar", "icone": "git",
-         "conteudo": "git clone https://github.com/inematds/inemaseo-sistemas && cd inemaseo-sistemas\npython3 --version"},
+         "conteudo": "git clone https://github.com/linnoff88-dev/inemaseo-sistemas && cd inemaseo-sistemas\npython3 --version"},
         {"rot": "Terminal · rodar os testes (sem rede)", "icone": "terminal",
          "conteudo": "for t in ferramentas/*/; do [ -d $t/tests ] && python3 -m unittest discover -s $t/tests; done"},
         {"rot": "Minhas perguntas × fonte (modelo)", "icone": "lista",
@@ -120,7 +120,7 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        {"t": "inemaseo-sistemas no GitHub (MIT)", "href": "https://github.com/inematds/inemaseo-sistemas", "icone": "git"},
+        {"t": "inemaseo-sistemas no GitHub (MIT)", "href": "https://github.com/linnoff88-dev/inemaseo-sistemas", "icone": "git"},
         {"t": "Search Console: guia de desempenho (consultas anônimas)", "href": "https://developers.google.com/search/blog/2022/10/performance-data-deep-dive", "icone": "grafico"},
         {"t": "Common Crawl: web graph por host e domínio", "href": "https://commoncrawl.org/blog/host--and-domain-level-web-graphs-may-june-and-july-2026", "icone": "camadas"}
       ]

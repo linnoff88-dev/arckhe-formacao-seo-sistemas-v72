@@ -142,7 +142,7 @@
         {
           "rot": "Terminal · download",
           "icone": "git",
-          "conteudo": "git clone https://github.com/inematds/inemaseo-sistemas && cd inemaseo-sistemas\npython3 --version"
+          "conteudo": "git clone https://github.com/linnoff88-dev/inemaseo-sistemas && cd inemaseo-sistemas\npython3 --version"
         },
         {
           "rot": "Terminal · run the tests (no network)",
@@ -274,7 +274,7 @@
       "links": [
         {
           "t": "inemaseo-sistemas on GitHub (MIT)",
-          "href": "https://github.com/inematds/inemaseo-sistemas",
+          "href": "https://github.com/linnoff88-dev/inemaseo-sistemas",
           "icone": "git"
         },
         {

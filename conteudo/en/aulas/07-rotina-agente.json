@@ -155,7 +155,7 @@
         "abas": [
           {
             "rot": "rotina.sh (Oct 19, 2026)",
-            "html": "<p><code>bash rotina.sh semana</code> with the sample CSVs from inema.club:</p><pre>importado: 10 linha(s) de resumo, 244 linha(s) de consulta → dados/gsc.sqlite\ninema.club semana 2026-10-11 (comparada com 2026-10-04): sem marca 0 cliques / 157 impr.; subiram 15, caíram 15, pauta 18, páginas sem clique 5 → rotina/2026-10-19/gsc/relatorio.html\noutput in rotina/2026-10-19</pre>"
+            "html": "<p><code>bash rotina.sh semana</code> with the sample CSVs from arckhe:</p><pre>importado: 10 linha(s) de resumo, 244 linha(s) de consulta → dados/gsc.sqlite\nARCKHÉ semana 2026-10-11 (comparada com 2026-10-04): sem marca 0 cliques / 157 impr.; subiram 15, caíram 15, pauta 18, páginas sem clique 5 → rotina/2026-10-19/gsc/relatorio.html\noutput in rotina/2026-10-19</pre>"
           },
           {
             "rot": "Agent's reading (Oct 19, 2026)",
@@ -269,17 +269,17 @@
       "links": [
         {
           "t": "inemaSEO method: the machine with agents and the cadence",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/METODO.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/METODO.md",
           "icone": "lista"
         },
         {
           "t": "inemaseo-sistemas on GitHub",
-          "href": "https://github.com/inematds/inemaseo-sistemas",
+          "href": "https://github.com/linnoff88-dev/inemaseo-sistemas",
           "icone": "git"
         },
         {
           "t": "inemaSEO Program, course 5: With Agents",
-          "href": "https://inematds.github.io/formacao-inemaseo-agentes-v72/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-sistemas-v72/formacao-inemaseo-agentes-v72/",
           "icone": "robo"
         }
       ]

@@ -69,7 +69,7 @@
       "saida": {
         "selo": "real",
         "abas": [
-          {"rot": "rotina.sh (19/10/2026)", "html": "<p><code>bash rotina.sh semana</code> com os CSV de exemplo do inema.club:</p><pre>importado: 10 linha(s) de resumo, 244 linha(s) de consulta → dados/gsc.sqlite\ninema.club semana 2026-10-11 (comparada com 2026-10-04): sem marca 0 cliques / 157 impr.; subiram 15, caíram 15, pauta 18, páginas sem clique 5 → rotina/2026-10-19/gsc/relatorio.html\nsaída em rotina/2026-10-19</pre>"},
+          {"rot": "rotina.sh (19/10/2026)", "html": "<p><code>bash rotina.sh semana</code> com os CSV de exemplo do arckhe:</p><pre>importado: 10 linha(s) de resumo, 244 linha(s) de consulta → dados/gsc.sqlite\nARCKHÉ semana 2026-10-11 (comparada com 2026-10-04): sem marca 0 cliques / 157 impr.; subiram 15, caíram 15, pauta 18, páginas sem clique 5 → rotina/2026-10-19/gsc/relatorio.html\nsaída em rotina/2026-10-19</pre>"},
           {"rot": "Leitura do agente (19/10/2026)", "html": "<p>Resposta real do <code>claude -p</code> (Claude Code pela assinatura, sem ferramentas) ao pedido acima, encurtada:</p><pre>1. Semana 05–11/10: 0 cliques e 157 impressões sem marca, contra 0 cliques\n   e 47 impressões em 28/09–04/10.\n2. Propostas (todas já têm página respondendo, então nenhuma página nova):\n   - Melhorar /es/aprender-inteligencia-artificial/: 106 impressões,\n     22 consultas, posição média 39,1 e 0 cliques. A pauta indicava página\n     nova para algumas dessas consultas, mas é esta página que já aparece.\n   - Reescrever o título de /cursos/278-laya-jev-decisoes-estruturadas-na-pratica/:\n     posição média 7,4, 5 impressões e 0 cliques.\n   - Melhorar /agentes-de-inteligencia-artificial/ para \"curso de agentes\n     de ia\": 4 impressões, posição 34,8.\n3. Para o humano decidir: vale investir no público em espanhol, que trouxe\n   quase todo o crescimento da semana, ou o foco continua no português?</pre><p>O agente também separou, sozinho, uma consulta que parecia teste interno e não a usou. A decisão sobre o espanhol fica com o dono.</p>"},
           {"rot": "Erros comuns", "html": "<ul><li><b>Dar ferramentas de escrita ao observador</b>: ele lê e propõe; quem muda o site passa pelo portão.</li><li><b>Pedir \"analise o SEO\"</b>: sem regras (só números do relatório, formato fixo), a resposta vira opinião genérica.</li><li><b>Cron no export do Bing</b>: não há API; essa parte é à mão, com lembrete.</li><li><b>Esquecer o decisões.md</b>: sem ele, o agente repete toda semana o que você já recusou.</li></ul>"}
         ]
@@ -120,9 +120,9 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        {"t": "Método inemaSEO: a máquina com agentes e a cadência", "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/METODO.md", "icone": "lista"},
-        {"t": "inemaseo-sistemas no GitHub", "href": "https://github.com/inematds/inemaseo-sistemas", "icone": "git"},
-        {"t": "Formação inemaSEO, curso 5: Com Agentes", "href": "https://inematds.github.io/formacao-inemaseo-agentes-v72/", "icone": "robo"}
+        {"t": "Método inemaSEO: a máquina com agentes e a cadência", "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/METODO.md", "icone": "lista"},
+        {"t": "inemaseo-sistemas no GitHub", "href": "https://github.com/linnoff88-dev/inemaseo-sistemas", "icone": "git"},
+        {"t": "Formação inemaSEO, curso 5: Com Agentes", "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-sistemas-v72/formacao-inemaseo-agentes-v72/", "icone": "robo"}
       ]
     }
   ]
