@@ -1,4 +1,4 @@
-# CLAUDE.md — formacao-inemaseo-sistemas-v72
+# CLAUDE.md — formacao-arckhe-seo-sistemas-v72
 
 Curso no formato ARCKHÉ AI Learning v7.2 (skill `formato-curso-v72`). Conteúdo em `conteudo/<lang>/`; nunca editar o HTML gerado à mão: editar o JSON e rodar `python3 gerar.py && python3 validar.py --links`. Conferir telas com `node ~/.claude/skills/formato-curso-v72/scripts/conferir-tela.cjs .` (HTTP local, 1366 e 390 px).
 Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`. Publicação = commit + push (GitHub Pages, raiz da main).
